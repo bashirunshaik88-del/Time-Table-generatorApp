@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Timetable Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>College Timetable Generator</h2>
+
+<!-- Subjects -->
+<label>Subjects (comma separated):</label><br>
+<input type="text" id="subjects" placeholder="java,atcd,iai,rtrp,dm,dbms"><br><br>
+
+<!-- Faculty -->
+<label>Faculty Names (comma separated):</label><br>
+<input type="text" id="faculty" placeholder="ravi,sita,anil,meena,john,kiran"><br><br>
+
+<!-- Time Slots -->
+<label>Time Slots (comma separated):</label><br>
+<input type="text" id="slots" placeholder="7:30-8:25,8:25-9:20,9:20-10:15"><br><br>
+
+<!-- Button -->
+<button onclick="generate()">Generate Timetable</button>
+
+<!-- Output -->
+<div id="output"></div>
+
+<!-- JS File Link -->
+<script src="script.js"></script>
+
+</body>
+</html>
